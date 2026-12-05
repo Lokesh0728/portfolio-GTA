@@ -1,0 +1,146 @@
+{
+  "generatedAt": "2026-12-05T07:35:00.000Z",
+  "totalFrames": 1216,
+  "clips": [
+    {
+      "id": "shotC",
+      "title": "Drone Dive Intro",
+      "fps": 24,
+      "duration": 7.917,
+      "fileStartOffset": 0,
+      "frameCount": 190,
+      "startFrame": 0,
+      "endFrame": 189,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/shotC"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/shotC"
+      }
+    },
+    {
+      "id": "clip1",
+      "title": "Walk to the Car · Marina",
+      "fps": 24,
+      "duration": 6.708,
+      "fileStartOffset": 12,
+      "frameCount": 161,
+      "startFrame": 190,
+      "endFrame": 350,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/clip1"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/clip1"
+      }
+    },
+    {
+      "id": "clip2",
+      "title": "Neon Street",
+      "fps": 24,
+      "duration": 7.625,
+      "fileStartOffset": 9,
+      "frameCount": 183,
+      "startFrame": 351,
+      "endFrame": 533,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/clip2"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/clip2"
+      }
+    },
+    {
+      "id": "shotA",
+      "title": "Car-Window Shots",
+      "fps": 24,
+      "duration": 8,
+      "fileStartOffset": 0,
+      "frameCount": 192,
+      "startFrame": 534,
+      "endFrame": 725,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/shotA"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/shotA"
+      }
+    },
+    {
+      "id": "clip3",
+      "title": "Highway Billboard",
+      "fps": 24,
+      "duration": 7.167,
+      "fileStartOffset": 20,
+      "frameCount": 172,
+      "startFrame": 726,
+      "endFrame": 897,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/clip3"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/clip3"
+      }
+    },
+    {
+      "id": "clip4",
+      "title": "Drive-In Screen",
+      "fps": 24,
+      "duration": 6.333,
+      "fileStartOffset": 40,
+      "frameCount": 152,
+      "startFrame": 898,
+      "endFrame": 1049,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/clip4"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/clip4"
+      }
+    },
+    {
+      "id": "clip5",
+      "title": "Blimp Over the Bridge",
+      "fps": 24,
+      "duration": 6.917,
+      "fileStartOffset": 26,
+      "frameCount": 166,
+      "startFrame": 1050,
+      "endFrame": 1215,
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "basePath": "/frames/desktop/clip5"
+      },
+      "mobile": {
+        "width": 960,
+        "height": 540,
+        "basePath": "/frames/mobile/clip5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #07060b;
+  --sunset-orange: #ff7a1a;
+  --vice-magenta: #ff2e88;
+  --vice-cyan: #24e5ff;
+  --text-primary: #f8f6f2;
+  --text-muted: #b9b1c4;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-anton), "Anton", Impact, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.font-condensed {
+  font-family: var(--font-bebas), "Bebas Neue", Impact, sans-serif;
+  letter-spacing: 0.06em;
+}
+
+.font-sans {
+  font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+}
+
+.neon-orange-glow {
+  text-shadow:
+    0 0 18px rgba(255, 122, 26, 0.55),
+    0 2px 12px rgba(0, 0, 0, 0.85);
+}
+
+.neon-magenta-glow {
+  text-shadow:
+    0 0 18px rgba(255, 46, 136, 0.6),
+    0 2px 12px rgba(0, 0, 0, 0.85);
+}
+
+.vice-gradient-text {
+  background: linear-gradient(100deg, #ff7a1a 0%, #ff2e88 65%, #ff8fc7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle scanline + vignette polish for HUD feel without obscuring footage */
+.hud-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 58%,
+    rgba(7, 6, 11, 0.45) 100%
+  );
+}
